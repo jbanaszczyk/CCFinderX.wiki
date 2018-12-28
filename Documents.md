@@ -3,7 +3,7 @@
 **Contact**: info@ccfinder.net  
 **Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
 
-* What's CCFinderX?
+* [What's CCFinderX?](What's-New)
 * Installation instractions
   * Installing to Windows XP/Vista
   * Installing to Ubuntu i386
