@@ -1,2 +1,2 @@
-[root](/)  
+[root](.)  
 [Original doc](Original-CCFinderX)  
