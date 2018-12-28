@@ -20,7 +20,7 @@ Nils Göde and Rainer Koschke, "Incremental Clone Detection", Proceedings of the
 
 Yue Jia, David Binkley, Mark Harman, Jens Krinke, and Makoto Matsushita, "KClone: A Proposed Apporach to Fast Precise Code Clone Detection", 3rd REF/TCSE International Workshop on Software Clones (IWSC 2009). Workshop proceedings of the 13th European Conference on Software Maintenance and Reengineering (CSMR2009), pp. 12-16. (March 23, 2009).
 
-Toshihiro Kamiya, "Interoperation Potential: Integration of Code-Clone Detection Methods with Other Analysis Methods", 3rd REF/TCSE International Workshop on Software Clones (IWSC 2009). Workshop proceedings of the 13th European Conference on Software Maintenance and Reengineering (CSMR2009), pp. 3-6. (March 23, 2009). The paper is also available at IWSC 2009 website.
+Toshihiro Kamiya, "Interoperation Potential: Integration of Code-Clone Detection Methods with Other Analysis Methods", 3rd REF/TCSE International Workshop on Software Clones (IWSC 2009). Workshop proceedings of the 13th European Conference on Software Maintenance and Reengineering (CSMR2009), pp. 3-6. (March 23, 2009). [The paper is also available at IWSC 2009 website](http://www.informatik.uni-bremen.de/st/IWSC/kamiya.pdf).
 
 Nam H. Pham, Hoan Anh Nguyen, Tung Thanh Nguyen, Jafar M. Al-Kofahi, Tien N. Nguyen, "Complete and Accurate Clone Detection in Graph-based Models", Proceedings of the 2009 IEEE 31st International Conference on Software Engineering (ICSE 2009), pp 276-286 (2009).
 
@@ -86,9 +86,9 @@ William S. Evans, Christopher W. Fraser, Fei Ma, "Clone Detection via Structural
 
 L. Jiang, G. Misherghi, Z. Su, S. Glondu, "DECKARD: Scalable and Accurate Tree-based Detection of Code Clones", Proc. 29th IEEE International Conference on Software Engineering (ICSE 2007) pp. 96-105 (2007).
 
-Toshihiro Kamiya, "IIAnalyzer: A Reverse Engineering Tool to Analyze Interactions between Objects", Technical Report (originally submitted to ICSM 2005) (2007/01/08).
+[Toshihiro Kamiya, "IIAnalyzer: A Reverse Engineering Tool to Analyze Interactions between Objects", Technical Report (originally submitted to ICSM 2005)](http://www.ccfinder.net/doc/submittedtoicsm2005tooldemo.pdf) (2007/01/08).
 
-R. Koschke, E. Merlo, A. Walenstein (Eds.), Duplication, Redundancy, and Similarity in Software (2007).
+[R. Koschke, E. Merlo, A. Walenstein (Eds.), Duplication, Redundancy, and Similarity in Software](http://drops.dagstuhl.de/portals/06301/) (2007).
 
 Jens Krinke, "A Study of Consistent and Inconsistent Changes to Code Clones", Proc. 14th Working Conference on Reverse Engineering (WCRE 2007), pp 170-178 (2007).
 
@@ -106,7 +106,7 @@ Reto Geiger, Beat Fluri, Harald Gall, Martin Pinzger, "Relation of Code Clones a
 
 Yoshiki Higo, Toshihiro Kamiya, Shinji Kusumoto, Katsuro Inoue, "Method and Implementation for Investigating Code Clones in a Software System", Information and Software Technology, pp. 618- (2006).
 
-Iryoung Jeong, SDD at Eclipsepedia has a link to www.ccfinder.net.
+[Iryoung Jeong, SDD at Eclipsepedia](http://wiki.eclipse.org/index.php/Duplicated_code_detection_tool_%28SDD%29) has a link to www.ccfinder.net.
 
 Cory Kapser, and Michael W. Godfrey, "'Cloning Considered Harmful' Considered Harmful", Proceedings of the 13th Working Conference on Reverse Engineering (WCRE 2006) - Volume 00, pp. 19-28 (2006).
 
@@ -131,7 +131,7 @@ Peter Weißgerber, and Stephan Diehl, "Identifying Refactorings from Source-Code
 # 2005
 
 This development project was selected "Super Creator" of 2004FY Exploratory Software Project (IPA).
-Announcement in Japanese (They will not make announcement about the award in the other languages, including Java or C++ ;-).
+[Announcement in Japanese](http://www.ipa.go.jp/jinzai/esp/2004mito2/creator.html) (They will not make announcement about the award in the other languages, including Java or C++ ;-).
 
 Raihan Al-Ekram, Cory Kapser, Michael Godfrey, "Cloning by Accident: An Empirical Study of Source Code Cloning Across Software Systems", International Symposium on Empirical Software Engineering, 2005
 
