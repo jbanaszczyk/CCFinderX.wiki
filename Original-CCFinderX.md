@@ -9,9 +9,9 @@ Source of CCFinderX: http://www.ccfinder.net
 CCFinderX is a major version up of CCFinder, and it has been totally re-designed and re-implemented from scratch. Its new design and technologies aim at improving performance, enabling a user-side customization of a preprocessor, and providing an interactive analysis based on metrics.
 
 # Snapshots of 10.2.5.0
-![CCFinderX logo](images/fig3.png)
-![CCFinderX logo](images/logonew32.png)
-![CCFinderX logo](images/logonew32.png)
-![CCFinderX logo](images/logonew32.png)
-![CCFinderX logo](images/logonew32.png)
 
+![CCFinderX logo](images/fig3.1et.png)
+![CCFinderX logo](images/fig4.1.2et.png)
+![CCFinderX logo](images/fig4.3.4et.png)
+![CCFinderX logo](images/fig5.1.1et.png)
+![CCFinderX logo](images/fig5.2.3et.png)
