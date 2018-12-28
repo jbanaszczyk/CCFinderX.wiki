@@ -3,3 +3,13 @@
 [What's New](What's-New)  
 [CCFinder in Articles](CCFinder-in-Articles)  
 [Contact](Contact)
+[Documents](Documents)
+* [What's CCFinderX?](What's-New)
+* Installation instractions
+  * Installing to Windows XP/Vista
+  * Installing to Ubuntu i386
+* Tutorial of GUI front-end GemX
+* Tutorial of CLI Tool ccfx
+* Troubleshooting
+* Acknowledgment
+
