@@ -1,2 +1,2 @@
-<p>&copy; 2009-2010 [AIST](https://www.aist.go.jp)
-<p>&copy; 2018 [Jacek Banaszczyk](https://github.com/jbanaszczyk)
+<p>&copy; 2009-2010 AIST
+<p>&copy; 2018 Jacek Banaszczyk
