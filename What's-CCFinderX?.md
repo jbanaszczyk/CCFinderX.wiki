@@ -21,10 +21,10 @@ CCFinderX is a code clone detection tool, which is totally re-designed from the 
 
 CCFinderX consists of a batch (command-line) tool ![clogo32](images/console32.png) ccfx and its GUI front-end ![CCFinderX logo](images/logonew32.png) GemX. This article describes how to detect and analyze code clone using GemX.
 
-> [Kamiya2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id1) Toshihiro Kamiya, Shinji Kusumoto, and Katsuro Inoue, "CCFinder: A Multi-Linguistic Token-based Code Clone Detection System for Large Scale Source Code," IEEE Trans. Software Engineering, vol. 28, no. 7, pp. 654-670, (2002-7).
+> [Kamiya2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id1): Toshihiro Kamiya, Shinji Kusumoto, and Katsuro Inoue, "CCFinder: A Multi-Linguistic Token-based Code Clone Detection System for Large Scale Source Code," IEEE Trans. Software Engineering, vol. 28, no. 7, pp. 654-670, (2002-7).
 
-> [Higo2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id2) Yoshiki Higo, Yasushi Ueda, Toshihiro Kamiya, Shinji Kusumoto and Katsuro Inoue, "On software maintenance process improvement based on code clone analysis", Proc. 4th International Conference, PROFES 2002 Rovaniemi, Finland, pp.185-197, (2002-12)
+> [Higo2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id2): Yoshiki Higo, Yasushi Ueda, Toshihiro Kamiya, Shinji Kusumoto and Katsuro Inoue, "On software maintenance process improvement based on code clone analysis", Proc. 4th International Conference, PROFES 2002 Rovaniemi, Finland, pp.185-197, (2002-12)
 
-> [Baker1995](http://www.ccfinder.net/doc/10.2/en/whats.html#id3) B.S. Baker, "On Finding Duplication and Near-Duplication in Large Software Systems," Proc. Second Working Conf. Reverse Eng. (WCRE '95), pp. 86-95,July 1995.
+> [Baker1995](http://www.ccfinder.net/doc/10.2/en/whats.html#id3): B.S. Baker, "On Finding Duplication and Near-Duplication in Large Software Systems," Proc. Second Working Conf. Reverse Eng. (WCRE '95), pp. 86-95,July 1995.
 
-> [Ueda2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id4) Yasushi Ueda, Yoshiki Higo, Toshihiro Kamiya, Shinji Kusumoto, and Katsuro Inoue"Gemini: Code Clone Analysis Tool," Proc. of 2002 International Symposium on Empirical Software Engineering (ISESE2002), vol.2, pp.31-32, Nara-ken New Public Hall, Nara, Japan, (October 3-4, 2002).
+> [Ueda2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id4): Yasushi Ueda, Yoshiki Higo, Toshihiro Kamiya, Shinji Kusumoto, and Katsuro Inoue"Gemini: Code Clone Analysis Tool," Proc. of 2002 International Symposium on Empirical Software Engineering (ISESE2002), vol.2, pp.31-32, Nara-ken New Public Hall, Nara, Japan, (October 3-4, 2002).
