@@ -4,7 +4,7 @@
 [CCFinder in Articles](CCFinder-in-Articles)  
 [Contact](Contact)
 
-[Documents](Documents)
+[Documents](CCFinderX-ver.-10.2-Documents)
 * [What's CCFinderX?](What's-New)
 * Installation instractions
   * Installing to Windows XP/Vista
