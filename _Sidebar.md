@@ -5,7 +5,7 @@
 [Contact](Contact)
 
 [Documents](CCFinderX-ver.-10.2-Documents)
-* [What's CCFinderX?](What's-New)
+* [What's CCFinderX?](What's-CCFinderX%3F)
 * Installation instractions
   * Installing to Windows XP/Vista
   * Installing to Ubuntu i386
