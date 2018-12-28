@@ -1,6 +1,6 @@
 # Original
 
-Source of CCFinderX: (http://www.ccfinder.net)
+Source of CCFinderX: http://www.ccfinder.net
 
 ## Latest
 
