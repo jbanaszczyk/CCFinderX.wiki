@@ -7,7 +7,7 @@
 [Documents](CCFinderX-ver.-10.2-Documents)
 * [What's CCFinderX?](What's-CCFinderX)
 * Installation instractions
-  * Installing to Windows XP/Vista
+  * [Installing to Windows](Installing-to-Windows)
   * Installing to Ubuntu i386
 * Tutorial of GUI front-end GemX
 * Tutorial of CLI Tool ccfx
