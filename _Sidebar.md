@@ -8,7 +8,6 @@
 * [What's CCFinderX?](What's-CCFinderX)
 * Installation instractions
   * [Installing to Windows](Installing-to-Windows)
-  * [Installing to Ubuntu](Installing-to-Ubuntu)
 * Tutorial of GUI front-end GemX
 * Tutorial of CLI Tool ccfx
 * Troubleshooting
