@@ -1,8 +1,7 @@
     Author:	Toshihiro Kamiya
     Created:	2008/May/2
-    Last-Modified:	2009/Jun/18
     Contact:	info@ccfinder.net
-    Copyright:	2005-2009 ( C ) Toshihiro Kamiya. All rights reserved.
+    Copyright:	2005-2010 &copyr; Toshihiro Kamiya. All rights reserved.
 
 Required Runtimes
 
