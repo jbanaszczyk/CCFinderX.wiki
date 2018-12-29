@@ -18,7 +18,7 @@ CCFinderX is a major version up of CCFinder, and it has been totally re-designed
 
 # Documents
 
-Documents of CCFinderX are available [here](Documents).
+Documents of CCFinderX are available [here](CCFinderX-ver.-10.2-Documents).
 
 # License
 
