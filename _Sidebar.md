@@ -9,7 +9,7 @@
 * Installation instractions
   * [Installing to Windows](Installing-to-Windows)
 * [Tutorial of GUI](Tutorial-of-GemX) front-end GemX
-* Tutorial of CLI Tool ccfx
+* [Tutorial of CLI](Tutorial-of-ccfx) Tool ccfx
 * Troubleshooting
 * Acknowledgment
 
