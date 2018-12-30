@@ -13,5 +13,5 @@ CCFinder is a code-clone detector. The first version was implemented in 1999 and
 CloneTracker (developed by By A. Lozano) measures the amount (i.e. number) and density (i.e. amount per time unit) of change in methods while they have a cloned code snippet versus while they do not. It also measures the amount and density of co-change in pairs of methods while they share a cloned code snippet versus while they do not.
 
 ---
-Last update Mar. 16, 2009. Since June 27, 2005.
+Last update Mar. 16, 2009. Since June 27, 2005.  
 (C) 2005-2009 ![AIST](images/symbolaist4.png), Toshihiro Kamiya. 
