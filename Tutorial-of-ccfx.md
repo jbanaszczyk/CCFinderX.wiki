@@ -27,7 +27,7 @@ The tool `ccfx` also works as a back end of GUI tool GemX, that is, GemX interna
 
 You can utilize the options of ccfx by invoking it directly at command line; some of such options are unavailable via GemX. Also, you can invoke ccfx in a batch file, in order to combine it with other command-line tools.
 
-The first argument of `ccfx` command line is an execution-mode specifier. The available execution modes are: `d`, `p`, `m`, `s`, and `f`. As for detail of each mode, see Execution modes of ccfx. You can obtain the list of execution modes by the following command line:
+The first argument of `ccfx` command line is an execution-mode specifier. The available execution modes are: `d`, `p`, `m`, `s`, and `f`. As for detail of each mode, see [Execution modes of ccfx](#execution-modes-of-ccfx). You can obtain the list of execution modes by the following command line:
 
 ```
 ccfx -h
@@ -54,9 +54,9 @@ In order to detect code clones with ccfx, use execution-mode d (d stands for det
 ccfx d java -dn c:\target\src
 ```
 
-The argument `java` means that target source files are written in Java. That is, with this argument, ccfx will search files having extension ".java" in (sub-directories of) the target directories, and apply a preprocessing for Java programming language. (The preprocessing is a kind of normalization, which depends on the syntax of each programming language, to improve correctness of clone detection. The detection algorithm itself is independent from programming languages; a single detection algorithm is used for source code written in any programming language.) Appendix includes a table of the preprocess script, programming language, and extensions of source files, as a section Preprocess Script Names.
+The argument `java` means that target source files are written in Java. That is, with this argument, ccfx will search files having extension ".java" in (sub-directories of) the target directories, and apply a preprocessing for Java programming language. (The preprocessing is a kind of normalization, which depends on the syntax of each programming language, to improve correctness of clone detection. The detection algorithm itself is independent from programming languages; a single detection algorithm is used for source code written in any programming language.) Appendix includes a table of the preprocess script, programming language, and extensions of source files, as a section [Preprocess Script Names](#preprocess-script-names).
 
-The option `-dn` is roughly to specify a directory which stores the target source files. The detected code clones will be stored to a file `a.ccfxd`, by default. In order to specify name of the output file, use option `-o file`. The details of the options are shown in Options of execution-mode d.
+The option `-dn` is roughly to specify a directory which stores the target source files. The detected code clones will be stored to a file `a.ccfxd`, by default. In order to specify name of the output file, use option `-o file`. The details of the options are shown in [Options of execution-mode `d`](#options-of-execution-mode-d).
 
 The clone-data file (output file) is a binary file. In order to print them as text, use execution-mode p of ccfx (p stands for pretty printing):
 
@@ -70,7 +70,7 @@ The execution-mode `p` has some options, which enable to extract part of informa
 ccfx p -ln a.ccfxd
 ```
 
-The details of options are shown in Options of execution-mode p.
+The details of options are shown in [Options of execution-mode `p`](#options-of-execution-mode-d).
 
 # Metrics and filtering
 
@@ -216,7 +216,7 @@ When you specify multiple file lists in the command line, ccfx will work as if a
 ccfx d java -i filelist1.txt -i filelist2.txt
 ```
 
-You can also specify option `-is` in a file list, in addition to a path of source file, option `-n`. When a file list including a line, which is including only `-is`, the source files before the line and the source files after the line will belong the distinct file groups. As for the file group, see the next section 5. File group.
+You can also specify option `-is` in a file list, in addition to a path of source file, option `-n`. When a file list including a line, which is including only `-is`, the source files before the line and the source files after the line will belong the distinct file groups. As for the file group, see the next section.
 
 # File group
 
@@ -279,7 +279,7 @@ The minimum length of the detected code clones. The unit of length is token (i.e
 * `-t number`  
 The minimum number of kinds of tokens in code fragments (metric TKS). The default is -t 12. For example, A code fragment "A = 1; B = 1 + 2; C = 1 + 2 + 3; D = 1 + 2 + 3 + 4;" consists of tokens, which are classified one of the following four kinds: identifier, "=", integer literal, ";". As a result, this code fragments will not be detected as a code clone with the default option -t 12.
 * `-w range_specifier`  
-This option is used to specify to detect inner-file clones and/or inter-file clones. The inter-file clone means that two code fragments of the code clone appear in the distinct two source files. The inner-file clone means the two code fragments of the code clone appear in the same source file. By giving argument f- to option -w (that is, -w f- ), the inter-file clones will not be detected. By giving argument w- to option -w (that is, -w w- ), the inner-file clones will not be detected. You can also give argument f+ or w+ explicitly, in order to specify to detect inter-file clones or inner-file clones, respectively. The default is -w f+w+, that is, detect both inter-file clones and inner-file clones. Option -w has yet another parameter, g+, g-, whose usages are shown in 5. File group.
+This option is used to specify to detect inner-file clones and/or inter-file clones. The inter-file clone means that two code fragments of the code clone appear in the distinct two source files. The inner-file clone means the two code fragments of the code clone appear in the same source file. By giving argument f- to option -w (that is, -w f- ), the inter-file clones will not be detected. By giving argument w- to option -w (that is, -w w- ), the inner-file clones will not be detected. You can also give argument f+ or w+ explicitly, in order to specify to detect inter-file clones or inner-file clones, respectively. The default is -w f+w+, that is, detect both inter-file clones and inner-file clones. Option -w has yet another parameter, g+, g-, whose usages are shown in [File group](#file-group).
 * `-dn directory`  
 This option means to specify both option -d and -n to the directory.
 * `-d directory`  
@@ -287,7 +287,7 @@ This option is used to specify a target directory, that is, the target source fi
 * `-n directory`  
 This option is to specify a directory for intermediate data files (preprocess-result files, or simply preprocessed files). When ccfx runs without option -n, it will generate a preprocessed file (.ccfxprep) for each of input source files, and will put the preprocessed file in the same directory of the corresponding source file. An argument of option -n should be the directory of source files or the parent directory of it. Otherwise, the option will be neglected.
 * `-i file_list`  
-When this option is specified, the ccfx will read paths of source files from the file list. The file list is a text file, which contains a path of source file in each line. The option -i will be useful when you have to detect clones from part of source files in a directory, or detect clones from source files having special extensions. See section 4. File list for the detail.
+When this option is specified, the ccfx will read paths of source files from the file list. The file list is a text file, which contains a path of source file in each line. The option -i will be useful when you have to detect clones from part of source files in a directory, or detect clones from source files having special extensions. See section [File list](#file-list) for the detail.
 * `--threads=number`  
 This option is to specify number of worker threads in code-clone detection. On multi-core CPU, the detection time will be shortened by this option.
 
