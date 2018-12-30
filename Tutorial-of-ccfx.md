@@ -3,21 +3,21 @@
 **Contact**: info@ccfinder.net  
 **Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
 
-    Contents
-    1. Outline of command line of ccfx]
-    2. Detection and printing of code clones
-    3. Metrics and filtering
-        Calculation of metrics
-        Filtering by metric values
-    4. File list
-        Generating a file list
-    5. File group
-        Code clone detection between versions with file group
-    Appendix
-        Execution modes of ccfx
-        Preprocess Script Names
-        Options of execution-mode d
-        Options of execution-mode p
+TOC
+1. Outline of command line of ccfx
+2. Detection and printing of code clones
+3. Metrics and filtering
+    1. Calculation of metrics
+    2. Filtering by metric values
+4. File list
+    1. Generating a file list
+5. File group
+    1. Code clone detection between versions with file group
+6. Appendix
+    1. Execution modes of ccfx
+    2. Preprocess Script Names
+    3. Options of execution-mode d
+    4. Options of execution-mode p
 
 # Outline of command line of `ccfx`
 
