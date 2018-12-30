@@ -258,9 +258,9 @@ Line-based metrics will be shown by menu `Metrics` &raquo; `Show Line-based Metr
 
 * **LOC**:  
 Raw line count of the source file.
-* **SLOC**:  	
+* **SLOC**:  
 Count of lines, in case of excluding lines without any valid tokens. Here, the "tokens" are specific to CCFinderX. (For example, definitions of simple getters/setters in Java source file will be entirely neglected by CCFinderX.) Such neglected characters are shown in green color in Source Text view.
-* **CLOC**:  	
+* **CLOC**:  
 Count of lines including at least one token of a code fragment of a code clone.
-* **CVRL**:  	
+* **CVRL**:  
 Ratio of the lines including a token of a code fragment of a code clone. CVRL = CLOC / SLOC.
