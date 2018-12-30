@@ -6,17 +6,18 @@
 **Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
 
 # TOC
-1. Detecting Code Clone
-2. Investigating Code Clones
-    1. Scatter Plot
-    2. File Table
-    3. Source Text
-    4. Clone-Set Table
-    5. Saving Detected Code Clone or Scope
-3. Analyzing Code Clones by Metrics
-    1. File Metrics
-    2. Clone Set Metrics
-    2. Line-based Metrics
+# TOC
+1. [Detecting Code Clone](#detecting-code-clone)
+2. [Investigating Code Clones](#investigating-code-clones)
+    1. [Scatter Plot](#scatter-plot)
+    2. [File Table](#file-table)
+    3. [Source Text](#source-text)
+    4. [Clone-Set Table](#clone-set-table)
+    5. [Saving Detected Code Clone or Scope](#saving-detected-code-clone-or-scope)
+3. Analyzing [Code Clones by Metrics](#analyzing-code-clones-by-metrics)
+    1. [File Metrics](#file-metrics)
+    2. [Clone Set Metrics](#clone-set-metrics)
+    3. [Line-based Metrics](#line-based-metrics)
 
 # Detecting Code Clone
 
