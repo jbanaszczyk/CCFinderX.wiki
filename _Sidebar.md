@@ -11,5 +11,5 @@
 * [Tutorial of GUI](Tutorial-of-GemX) front-end GemX
 * [Tutorial of CLI](Tutorial-of-ccfx) Tool ccfx
 * [Troubleshooting](Troubleshooting)
-* Acknowledgment
+* [Acknowledgment](Acknowledgment)
 
