@@ -7,11 +7,11 @@
 
 1. Detecting Code Clone
 2. Investigating Code Clones
-  2.1. Scatter Plot
-  2.2. File Table
-  2.3. Source Text
-  2.4. Clone-Set Table
-  2.5. Saving Detected Code Clone or Scope
+  1. Scatter Plot
+  2. File Table
+  3. Source Text
+  4. Clone-Set Table
+  5. Saving Detected Code Clone or Scope
 3. Analyzing Code Clones by Metrics
   3.1. File Metrics
   3.2. Clone Set Metrics
