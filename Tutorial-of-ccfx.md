@@ -6,7 +6,7 @@
 # TOC
 1. [Outline of command line of ccfx](#outline-of-command-line-of-ccfx)
 2. [Detection and printing of code clones](#detection-and-printing-of-code-clones)
-3. [Metrics and filtering](#metrics-and-filtering
+3. [Metrics and filtering](#metrics-and-filtering)
     1. [Calculation of metrics](#calculation-of-metrics)
     2. [Filtering by metric values](#filtering-by-metric-values)
 4. [File list](#file-list)
@@ -54,9 +54,9 @@ In order to detect code clones with ccfx, use execution-mode d (d stands for det
 ccfx d java -dn c:\target\src
 ```
 
-The argument `java` means that target source files are written in Java. That is, with this argument, ccfx will search files having extension ".java" in (sub-directories of) the target directories, and apply a preprocessing for Java programming language. (The preprocessing is a kind of normalization, which depends on the syntax of each programming language, to improve correctness of clone detection. The detection algorithm itself is independent from programming languages; a single detection algorithm is used for source code written in any programming language.) Appendex includes a table of the preprocess script, programming language, and extensions of source files, as a section Preprocess Script Names.
+The argument `java` means that target source files are written in Java. That is, with this argument, ccfx will search files having extension ".java" in (sub-directories of) the target directories, and apply a preprocessing for Java programming language. (The preprocessing is a kind of normalization, which depends on the syntax of each programming language, to improve correctness of clone detection. The detection algorithm itself is independent from programming languages; a single detection algorithm is used for source code written in any programming language.) Appendix includes a table of the preprocess script, programming language, and extensions of source files, as a section Preprocess Script Names.
 
-The option `-dn` is roughly to specify a directory which stores the target source files. The detected code clones will be stored to a file `a.ccfxd`, by default. In oder to specify name of the output file, use option `-o file`. The details of the options are shown in Options of execution-mode d.
+The option `-dn` is roughly to specify a directory which stores the target source files. The detected code clones will be stored to a file `a.ccfxd`, by default. In order to specify name of the output file, use option `-o file`. The details of the options are shown in Options of execution-mode d.
 
 The clone-data file (output file) is a binary file. In order to print them as text, use execution-mode p of ccfx (p stands for pretty printing):
 
@@ -110,7 +110,7 @@ Filtering of clone-data file with the metrics requires the following two steps; 
 
 ### Step 1
 
-As an example, considering removal of source files who don't related to code clone. Assume that file metrics is already calculated as a file `filemetrics.tsv`. Also, the predicate (to identify the files to be remaining) is "the file is including code fragments of a code clone?", that is, CVR > 0.0 as an expression using clone metrics.
+As an example, considering removal of source files who don't related to code clone. Assume that file metrics is already calculated as a file `filemetrics.tsv`. Also, the predicate (to identify the files to be remaining) is "the file is including code fragments of a code clone?", that is, `CVR > 0.0` as an expression using clone metrics.
 
 The command line below is to extract the set of file IDs that satisfy this predicate
 
@@ -186,7 +186,7 @@ The CCFinderX (ccfx) doesn't have a capability to identify a tool-generated sour
 * Includes some source files having a non-standard extension    
 By default, a source file with special extension will not be regarded as a target (in execution-mode d's option -d, or file searching in execution-mode f). If you are using such special extensions (for example,.inl in VC++), and you want to include such files in the target of clone detection, use a file list in order to specify these files explicitly.
 * Modification of the order in source files  
-By default, the order of source files is a kind of lexical order, with comparing paths of source files encoding in UTF-8. For example, when you want to place some two directories in the nearhood in a clone scatter plot, you can edit the file list.
+By default, the order of source files is a kind of lexical order, with comparing paths of source files encoding in UTF-8. For example, when you want to place some two directories in the near hood in a clone scatter plot, you can edit the file list.
 
 ## Generating a file list
 
@@ -277,7 +277,7 @@ The execution-mode `d` has the following options to change conditions in code-cl
 * `-b number`    
 The minimum length of the detected code clones. The unit of length is token (i.e., metric LEN). The default is -b 50. The code fragments whose LEN is smaller than this value will not be detected as a code clone.
 * `-t number`  
-The minimum number of kinds of tokens in code fragments (metric TKS). The default is -t 12. For example, A code fragment "A = 1; B = 1 + 2; C = 1 + 2 + 3; D = 1 + 2 + 3 + 4;" consists of tokens, which are classified one of the following four kinds: identifer, "=", integer literal, ";". As a result, this code fragments will not be detected as a code clone with the default option -t 12.
+The minimum number of kinds of tokens in code fragments (metric TKS). The default is -t 12. For example, A code fragment "A = 1; B = 1 + 2; C = 1 + 2 + 3; D = 1 + 2 + 3 + 4;" consists of tokens, which are classified one of the following four kinds: identifier, "=", integer literal, ";". As a result, this code fragments will not be detected as a code clone with the default option -t 12.
 * `-w range_specifier`  
 This option is used to specify to detect inner-file clones and/or inter-file clones. The inter-file clone means that two code fragments of the code clone appear in the distinct two source files. The inner-file clone means the two code fragments of the code clone appear in the same source file. By giving argument f- to option -w (that is, -w f- ), the inter-file clones will not be detected. By giving argument w- to option -w (that is, -w w- ), the inner-file clones will not be detected. You can also give argument f+ or w+ explicitly, in order to specify to detect inter-file clones or inner-file clones, respectively. The default is -w f+w+, that is, detect both inter-file clones and inner-file clones. Option -w has yet another parameter, g+, g-, whose usages are shown in 5. File group.
 * `-dn directory`  
