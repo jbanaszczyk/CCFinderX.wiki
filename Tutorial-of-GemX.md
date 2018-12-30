@@ -1,11 +1,8 @@
-![hint](images/hint.png) 
-
 **Author**: Toshihiro Kamiya  
 **Created**: 2008/May/7  
 **Contact**: info@ccfinder.net  
 **Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
 
-# TOC
 # TOC
 1. [Detecting Code Clone](#detecting-code-clone)
 2. [Investigating Code Clones](#investigating-code-clones)
