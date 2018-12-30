@@ -1,8 +1,9 @@
+![hint](images/hint.png)
+
 **Author**: Toshihiro Kamiya  
 **Created**: 2008/May/7  
 **Contact**: info@ccfinder.net  
 **Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
-
 
     Contents
     1. Detecting Code Clone
@@ -18,6 +19,7 @@
         Line-based Metrics
 
 # Detecting Code Clone
+
 
 Specify target source code from menu [File]-[Detect Clones]. That is, select a (preprocess script of) programming language and directories of the garget source code.
 
