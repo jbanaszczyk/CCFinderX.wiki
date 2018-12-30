@@ -5,11 +5,11 @@
 
 # TOC
 
-1. I can't invoke GemX
-2. The tool stopped with a message something like "abnormal termination..."
-3. The tool neglects some existing source files
-4. Source code is shown as garbled characters
-5. The tool does not use extra CPU cores
+1. [I can't invoke GemX](i-cant-invoke-gemx)
+2. [The tool stopped with a message something like "abnormal termination..."](#the-tool-stopped-with-a-message-something-like-abnormal-termination)
+3. [The tool neglects some existing source files](#the-tool-neglects-some-existing-source-files)
+4. [Source code is shown as garbled characters](#source-code-is-shown-as-garbled-characters)
+5. [The tool does not use extra CPU cores](#the-tool-does-not-use-extra-cpu-cores)
 
 # I can't invoke GemX
 
