@@ -1,13 +1,10 @@
-カラフルボックス
-Tutorial of GUI front-end GemX
+**Author**: Toshihiro Kamiya  
+**Created**: 2008/May/7  
+**Contact**: info@ccfinder.net  
+**Copyright**: 2005-2010 &copy; Toshihiro Kamiya. All rights reserved.
 
-    Author:	Toshihiro Kamiya
-    Date:	2008/May/7
-    Contact:	info@ccfinder.net
-    Copyright:	2005-2008 ( C ) Toshihiro Kamiya. All rights reserved.
 
-Contents
-
+    Contents
     1. Detecting Code Clone
     2. Investigating Code Clones
         2.1 Scatter Plot
@@ -20,7 +17,7 @@ Contents
         Clone Set Metrics
         Line-based Metrics
 
-1. Detecting Code Clone
+# Detecting Code Clone
 
 Specify target source code from menu [File]-[Detect Clones]. That is, select a (preprocess script of) programming language and directories of the garget source code.
 
