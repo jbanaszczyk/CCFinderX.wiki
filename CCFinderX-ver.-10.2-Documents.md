@@ -6,8 +6,7 @@
 * [What's CCFinderX?](What's-CCFinderX)
 * Installation instractions
   * [Installing to Windows](Installing-to-Windows)
-  * Installing to Ubuntu i386
-* Tutorial of GUI front-end GemX
-* Tutorial of CLI Tool ccfx
-* Troubleshooting
-* Acknowledgment
+* [Tutorial of GUI](Tutorial-of-GemX) front-end GemX
+* [Tutorial of CLI](Tutorial-of-ccfx) Tool ccfx
+* [Troubleshooting](Troubleshooting)
+* [Acknowledgment](Acknowledgment)
