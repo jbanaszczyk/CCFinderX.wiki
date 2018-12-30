@@ -1,15 +1,14 @@
 [root](.)  
-[Original doc](Original-CCFinderX)  
-[What's New](What's-New)  
-[CCFinder in Articles](CCFinder-in-Articles)  
-[Contact](Contact)
+[Original doc](origin/Original-CCFinderX)  
+[What's New](origin/What's-New)  
+[CCFinder in Articles](origin/CCFinder-in-Articles)  
+[Contact](origin/Contact)
 
-[Documents](CCFinderX-ver.-10.2-Documents)
-* [What's CCFinderX?](What's-CCFinderX)
+[Documents](origin/CCFinderX-ver.-10.2-Documents)
+* [What's CCFinderX?](origin/What's-CCFinderX)
 * Installation instractions
-  * [Installing to Windows](Installing-to-Windows)
-* [Tutorial of GUI](Tutorial-of-GemX) front-end GemX
-* [Tutorial of CLI](Tutorial-of-ccfx) Tool ccfx
-* [Troubleshooting](Troubleshooting)
-* [Acknowledgment](Acknowledgment)
-
+  * [Installing to Windows](origin/Installing-to-Windows)
+* [Tutorial of GUI](origin/Tutorial-of-GemX) front-end GemX
+* [Tutorial of CLI](origin/Tutorial-of-ccfx) Tool ccfx
+* [Troubleshooting](origin/Troubleshooting)
+* [Acknowledgment](origin/Acknowledgment)
