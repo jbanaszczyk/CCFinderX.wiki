@@ -12,7 +12,10 @@ Attention! CCFinderX can't run without the following runtimes.
 # Install
 
 * Install Python and JRE
-* Unzip [ccfx-win32-en.zip](http://www.ccfinder.net/download/ccfx-win32-en.zip)
+* Download 
+  * [github:: ccfx-win32-en.zip](https://github.com/jbanaszczyk/CCFinderX/releases/download/original/ccfx-win32-en.zip)
+  * alternative [original:: ccfx-win32-en.zip](http://www.ccfinder.net/download/ccfx-win32-en.zip)
+* Unzip 
 * Run GemX.bat
 * Follow the [Tutorial of GUI front-end GemX](Tutorial-of-GemX)
 
