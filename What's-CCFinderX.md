@@ -19,7 +19,11 @@ CCFinderX is a code clone detection tool, which is totally re-designed from the 
 
 (Note for CCFinder users: The GemX is a re-designed tool of Gemini [Ueda2002](http://www.ccfinder.net/doc/10.2/en/whats.html#ueda2002).)
 
-CCFinderX consists of a batch (command-line) tool ![clogo32](images/console32.png) ccfx and its GUI front-end ![CCFinderX logo](images/logonew32.png) GemX. This article describes how to detect and analyze code clone using GemX.
+CCFinderX consists of a batch (command-line) tool ![clogo32](images/console32.png) ccfx and its GUI front-end ![CCFinderX logo](images/logonew32.png) GemX.
+
+---
+
+This articles describe how to detect and analyze code clone using GemX:
 
 > [Kamiya2002](http://www.ccfinder.net/doc/10.2/en/whats.html#id1): Toshihiro Kamiya, Shinji Kusumoto, and Katsuro Inoue, "CCFinder: A Multi-Linguistic Token-based Code Clone Detection System for Large Scale Source Code," IEEE Trans. Software Engineering, vol. 28, no. 7, pp. 654-670, (2002-7).
 
